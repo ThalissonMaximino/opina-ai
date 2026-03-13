@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/feed.tsx","./src/components/nicknamegate.tsx","./src/components/opinioncard.tsx","./src/components/postform.tsx","./src/components/votebuttons.tsx","./src/i18n/i18n.ts","./src/utils/nickname.ts","./src/utils/storage.ts"],"version":"5.9.3"}
